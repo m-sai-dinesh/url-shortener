@@ -2,9 +2,9 @@ POST http://localhost:3000/url-shortener
 Content-Type: application/json
 
 {
-    "url" : "https://sai-dinesh.dev/"
+    "url" : "url_to_shorten"
 }
 
 ###
 
-GET http://localhost:3000/url-shortener/VxQgAW4p
+GET http://localhost:3000/url-shortener/unique_code_for_the_above_url
